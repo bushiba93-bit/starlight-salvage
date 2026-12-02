@@ -21,6 +21,7 @@ export function createWorld(seed) {
   return {
     rng,
     seed,
+    stars,
     time: 0,
     screen: 'start', // 'start' | 'play' | 'end'
     ship: {
@@ -28,6 +29,7 @@ export function createWorld(seed) {
       y: VIEW.height - 90,
       vx: 0,
       vy: 0,
+      radius: SHIP.radius,
       tilt: 0,
       invulnerableUntil: 0,
       boostUntil: 0,
